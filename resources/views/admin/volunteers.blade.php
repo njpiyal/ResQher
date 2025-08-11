@@ -154,7 +154,7 @@
                         let coordinate = $(value).data('lat') + ',' + $(value).data('lng');
 
                         if (coordinate) {
-                            let apiKey = 'AIzaSyCz8_vQnXWI4K3xbDTLtpDGkp82rG3FZZU';
+                            let apiKey = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx';
                             let url = `https://maps.googleapis.com/maps/api/geocode/json?latlng=${coordinate}&key=${apiKey}`;
 
                             $.ajax({

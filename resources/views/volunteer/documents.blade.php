@@ -189,7 +189,7 @@
                     let coordinate = coordinate_markup.data('lat') + ',' + coordinate_markup.data('lng');
 
                     if (coordinate) {
-                        let apiKey = 'AIzaSyCz8_vQnXWI4K3xbDTLtpDGkp82rG3FZZU';
+                        let apiKey = 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxx';
                         let url = `https://maps.googleapis.com/maps/api/geocode/json?latlng=${coordinate}&key=${apiKey}`;
 
                         $.ajax({
